@@ -1,0 +1,26 @@
+### Alle Pizzen (Preise ändern sich bei jeder Anfrage)
+GET http://localhost:3000/pizzas
+
+### Eine Pizza
+GET http://localhost:3000/pizzas/Salami
+
+### Alle Bestellungen
+GET http://localhost:3000/orders
+
+### Eine Bestellung
+GET http://localhost:3000/orders/1
+
+### Neue Bestellung (201)
+POST http://localhost:3000/orders
+Content-Type: application/json
+
+{ "pizza": "Funghi", "size": "Mittel", "cheese": true, "quantity": 2, "date": "2026-12-20", "price": 9.00 }
+
+### Bestellung ändern (200)
+PUT http://localhost:3000/orders/1
+Content-Type: application/json
+
+{ "pizza": "Salami", "size": "Mittel", "cheese": false, "quantity": 1, "date": "2026-12-20", "price": 9.50 }
+
+### Bestellung löschen (200)
+DELETE http://localhost:3000/orders/2
